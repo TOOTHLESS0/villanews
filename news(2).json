@@ -1,0 +1,30 @@
+{
+  "articles": [
+    {
+      "id": "vn-mxjak4kf-irjoj",
+      "headline": "National Castle Force Builds Weapon Of Mass Destruction",
+      "category": "War",
+      "date": "2026-12-11T17:58:00.000Z",
+      "author": "VillaNews Staff",
+      "breaking": true,
+      "featured": true,
+      "summary": "The technological department of the castle empire has created a new weapon",
+      "content": [
+        "Today, the castle empire has built a super weapon capable of wiping villages in one hit."
+      ]
+    },
+    {
+      "id": "vn-mxj552f8-2xmeg",
+      "headline": "National Castle Force Annexes End City from Endermada",
+      "category": "World",
+      "date": "2026-12-11T15:23:00.000Z",
+      "author": "Villa times",
+      "breaking": true,
+      "featured": false,
+      "summary": "Yesterday, 11 / 11/ 2026, 04 : 03 PM, The castle kingdom had successfully annexed the End City located in the Dry Dunes",
+      "content": [
+        "The castle force unexpectedly attacked the Endermada and secured their End City located in the Dry Dunes, their forces later transformed the city into what is now known as \"Fort Knox\", the SMPEA's most secure vault."
+      ]
+    }
+  ]
+}
