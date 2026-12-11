@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101318"><meta name="description" content="VillaNews — independent news from the world of your Minecraft server.">
+  <title>VillaNews | The world, as it happens</title>
+  <link rel="manifest" href="manifest.json"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><div class="wrap topline-inner"><span>INDEPENDENT SERVER NEWS</span><span id="edition-date"></span><span class="fiction">FICTIONAL MINECRAFT SERVER BROADCAST</span></div></div>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="VillaNews home"><span class="brand-mark">V</span><span>Villa<span>News</span><small>THE WORLD, AS IT HAPPENS</small></span></a>
+    <nav><a class="active" href="index.html">Home</a><a href="archive.html">News archive</a><a href="#about">About</a></nav>
+    <button class="notify-btn" id="enable-notifications"><span class="bell">♧</span> Enable alerts</button>
+    <button class="menu-btn" id="menu-toggle" aria-label="Toggle menu">☰</button>
+  </div></header>
+  <main>
+    <section class="breaking-bar"><div class="wrap breaking-inner"><span class="breaking-label"><i></i> BREAKING</span><div class="ticker-window"><div class="ticker-track" id="ticker">Loading latest headlines…</div></div></div></section>
+    <section class="wrap intro"><div><p class="eyebrow">YOUR SERVER. YOUR STORIES.</p><h1>The world, <em>as it happens.</em></h1><p class="intro-copy">Politics, conflict, discoveries and the everyday chaos of block-shaped civilisation. The stories shaping our world, reported from inside it.</p></div><div class="edition-card"><span class="edition-label">VILLANEWS / DAILY EDITION</span><strong id="edition-number">VOL. 01</strong><span>Independent. In-universe. Unofficial.</span><div class="live-dot"><i></i> BROADCASTING</div></div></section>
+    <section class="wrap lead-grid"><div class="lead-column"><div class="section-heading"><h2>Top story</h2><span>EDITOR'S PICK</span></div><article id="lead-story" class="lead-story skeleton"><div class="lead-art"><span>VILLANEWS SPECIAL REPORT</span><b>THE<br>WORLD<br>IS CHANGING.</b></div><div class="lead-body"><span class="category">LOADING</span><h3>Loading the latest report…</h3><p>Fetching headlines from the VillaNews desk.</p></div></article></div><aside class="side-column"><div class="section-heading"><h2>Latest reports</h2><a href="archive.html">VIEW ALL →</a></div><div id="latest-list" class="latest-list"></div><div class="bulletin"><span class="bulletin-tag">THE VILLANEWS BRIEFING</span><h3>Stay ahead<br>of the story.</h3><p>Enable browser alerts to hear when a new bulletin breaks.</p><button id="briefing-notify">ENABLE ALERTS <span>↗</span></button></div></aside></section>
+    <section class="wrap section-block"><div class="section-heading"><h2>Across the server</h2><span>THE LATEST, BY DESK</span></div><div class="category-grid" id="category-grid"></div></section>
+    <section class="wrap newsletter" id="about"><div><span class="eyebrow">ABOUT THE DESK</span><h2>News from <em>our world.</em></h2><p>VillaNews is a fictional, in-universe news outlet for a Minecraft server. Headlines and events are part of the server's storytelling, not real-world reporting.</p></div><div class="newsletter-actions"><span>NEVER MISS A SERVER STORY</span><button class="outline-btn" id="about-notify">TURN ON BROWSER ALERTS ↗</button><small>Notifications are optional and can be switched off in your browser settings.</small></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">V</span><span>Villa<span>News</span><small>THE WORLD, AS IT HAPPENS</small></span></a><span>© <span id="year"></span> VILLANEWS · FICTIONAL SERVER MEDIA</span><a href="archive.html">NEWS ARCHIVE ↑</a></div></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="breaking-modal" class="modal" aria-hidden="true"><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="Close">×</button><div class="modal-kicker"><i></i> VILLANEWS BREAKING ALERT</div><span class="category" id="modal-category">BREAKING</span><h2 id="modal-title"></h2><p id="modal-summary"></p><div class="modal-foot"><span id="modal-time"></span><button id="modal-read">READ REPORT ↗</button></div></div></div>
+  <script src="app.js"></script>
+</body></html>

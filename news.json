@@ -1,0 +1,75 @@
+{
+  "articles": [
+    {
+      "id": "vn-001",
+      "headline": "CAPITAL COUNCIL CALLS EMERGENCY SESSION AFTER BORDER DISPUTE",
+      "category": "Politics",
+      "date": "2026-12-11T14:30:00Z",
+      "author": "Mira Stone · Political Desk",
+      "breaking": true,
+      "featured": true,
+      "summary": "The capital's council has called an emergency meeting after reports of a tense standoff near the eastern border. Officials have urged residents to remain calm while envoys are dispatched.",
+      "content": [
+        "The capital's council has called an emergency session following reports of a tense standoff near the eastern border. The nature of the disagreement remains unclear, but officials say a delegation is being assembled to speak with representatives from the neighbouring settlement.",
+        "The council has not announced any travel restrictions. Residents have been asked to avoid spreading unverified claims while discussions continue.",
+        "VillaNews will update this report as more information becomes available."
+      ]
+    },
+    {
+      "id": "vn-002",
+      "headline": "NEW SETTLEMENT DISCOVERED BEYOND THE SOUTHERN HILLS",
+      "category": "World",
+      "date": "2026-12-11T12:05:00Z",
+      "author": "Eli Craft · World Desk",
+      "breaking": false,
+      "featured": false,
+      "summary": "Travellers returning from the southern hills describe a small settlement with unusual architecture and an apparently thriving market.",
+      "content": [
+        "A group of travellers has returned with reports of a settlement beyond the southern hills. The group described compact homes, a central trading area and a network of paths leading into the surrounding countryside.",
+        "The settlement's residents have not yet made an official statement. Explorers are being encouraged to approach respectfully and avoid disturbing local builds."
+      ]
+    },
+    {
+      "id": "vn-003",
+      "headline": "MARKET WATCH: DIAMOND PRICES SHIFT AS TRADERS CHANGE ROUTES",
+      "category": "Economy",
+      "date": "2026-12-10T19:40:00Z",
+      "author": "Pax Ledger · Economy Desk",
+      "breaking": false,
+      "featured": false,
+      "summary": "A change in popular trading routes has caused merchants to rethink where they buy and sell some of the server's most sought-after resources.",
+      "content": [
+        "Merchants across the central market are reporting a change in demand for diamonds and selected building materials. Several traders say that new routes have made it easier for smaller shops to reach customers.",
+        "The market remains open, and no official price controls have been announced. VillaNews reminds readers that all prices mentioned in this fictional report are part of the server's roleplay."
+      ]
+    },
+    {
+      "id": "vn-004",
+      "headline": "MYSTERIOUS LIGHTS REPORTED OVER THE NETHER PORTAL",
+      "category": "Mysteries",
+      "date": "2026-12-10T16:15:00Z",
+      "author": "Nox Vale · Investigations",
+      "breaking": true,
+      "featured": false,
+      "summary": "Several players claim to have seen strange particles and flashes near the old portal. The cause has not been confirmed.",
+      "content": [
+        "Unusual lights have reportedly appeared near the old Nether portal, prompting speculation among explorers. Witness accounts differ, and no independent confirmation has been provided.",
+        "The server's builders have not commented. Until more is known, the VillaNews desk is treating the reports as unverified."
+      ]
+    },
+    {
+      "id": "vn-005",
+      "headline": "COMMUNITY BUILD PROJECT OPENS ITS GATES TO VOLUNTEERS",
+      "category": "Community",
+      "date": "2026-12-09T10:00:00Z",
+      "author": "June Birch · Community Desk",
+      "breaking": false,
+      "featured": false,
+      "summary": "Organisers are inviting builders to help restore the old town square, with materials and design suggestions welcome.",
+      "content": [
+        "The community restoration project has opened its gates to volunteers. Organisers say the first phase will focus on lighting, paths and public spaces around the old town square.",
+        "Builders of every experience level are welcome to contribute ideas. The project is intended to be a shared community space."
+      ]
+    }
+  ]
+}
