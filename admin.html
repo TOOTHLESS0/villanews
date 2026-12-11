@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101318"><title>VillaNews Newsroom</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.admin-wrap{width:min(1100px,calc(100% - 32px));margin:44px auto 80px}
+.admin-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.admin-head h1{font:700 clamp(2rem,5vw,3.5rem)/1.05 'Playfair Display',serif;margin:8px 0}
+.admin-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:22px}
+.admin-panel{background:var(--panel);border:1px solid var(--line);padding:22px;border-radius:8px}
+.admin-panel h2{margin:0 0 18px;font-size:1.1rem}
+.field{display:grid;gap:7px;margin:0 0 16px}
+.field label{font:500 .72rem 'DM Mono',monospace;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.field input,.field textarea,.field select{width:100%;background:#0e1217;color:var(--text);border:1px solid var(--line);border-radius:4px;padding:12px;font:inherit}
+.field textarea{min-height:110px;resize:vertical}.field textarea#content{min-height:190px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.checks{display:flex;gap:18px;flex-wrap:wrap;margin:4px 0 18px;color:var(--muted);font-size:.9rem}
+.checks label{display:flex;gap:8px;align-items:center}
+.admin-actions{display:flex;gap:10px;flex-wrap:wrap}
+.admin-btn{border:1px solid var(--line);background:#222a34;color:var(--text);padding:11px 15px;border-radius:4px;cursor:pointer;font:600 .78rem 'DM Mono',monospace;letter-spacing:.04em}
+.admin-btn.primary{background:var(--red);border-color:var(--red);color:white}.admin-btn:hover{filter:brightness(1.12)}
+.small-note{color:var(--muted);font-size:.84rem;line-height:1.55}
+.story-list{display:grid;gap:10px}.story-row{border:1px solid var(--line);padding:12px;border-radius:4px;display:flex;gap:12px;justify-content:space-between;align-items:center}
+.story-row strong{display:block;font-size:.88rem}.story-row small{color:var(--muted)}
+.story-actions{display:flex;gap:6px}.story-actions button{background:none;border:1px solid var(--line);color:var(--text);padding:7px;cursor:pointer;border-radius:3px}
+.status{margin-top:12px;color:#9fd6ad;font-size:.85rem;min-height:1.3em}
+@media(max-width:800px){.admin-grid{grid-template-columns:1fr}.field-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="topline"><div class="wrap topline-inner"><span>VILLANEWS / NEWSROOM</span><span>EDITOR DESK</span><span class="fiction">LOCAL DRAFTING TOOL</span></div></div>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="index.html"><span class="brand-mark">V</span><span>Villa<span>News</span><small>THE WORLD, AS IT HAPPENS</small></span></a>
+<nav><a href="index.html">Website</a><a href="archive.html">Archive</a><a class="active" href="admin.html">Newsroom</a></nav>
+</div></header>
+<main class="admin-wrap">
+<div class="admin-head"><div><p class="eyebrow">EDITORIAL CONTROL ROOM</p><h1>Newsroom</h1><p class="small-note">Draft stories, manage your headlines and export the public news feed.</p></div>
+<div class="admin-actions"><button class="admin-btn" id="import-btn">IMPORT news.json</button><button class="admin-btn primary" id="download-btn">EXPORT news.json ↓</button></div></div>
+<div class="admin-grid">
+<section class="admin-panel">
+<h2 id="form-heading">WRITE A STORY</h2>
+<form id="story-form">
+<div class="field"><label for="headline">Headline</label><input id="headline" required maxlength="120" placeholder="THE COUNCIL ANNOUNCES A NEW LAW"></div>
+<div class="field-row">
+<div class="field"><label for="category">Category</label><select id="category"><option>Politics</option><option>World</option><option>Economy</option><option>War</option><option>Investigations</option><option>Community</option><option>Emergencies</option><option>Mysteries</option><option>Other</option></select></div>
+<div class="field"><label for="author">Byline</label><input id="author" value="VillaNews Staff" maxlength="80" required></div>
+</div>
+<div class="field"><label for="date">Publication date</label><input id="date" type="datetime-local" required></div>
+<div class="field"><label for="summary">Summary</label><textarea id="summary" maxlength="400" required placeholder="A short summary shown on the homepage and archive."></textarea></div>
+<div class="field"><label for="content">Article body · one paragraph per blank line</label><textarea id="content" required placeholder="Write the opening paragraph…&#10;&#10;Write the next paragraph…"></textarea></div>
+<div class="checks"><label><input id="breaking" type="checkbox"> Breaking news</label><label><input id="featured" type="checkbox"> Featured homepage story</label></div>
+<div class="admin-actions"><button class="admin-btn primary" type="submit" id="save-btn">SAVE STORY</button><button class="admin-btn" type="button" id="reset-btn">NEW / CLEAR</button></div>
+<p class="status" id="status" role="status"></p>
+</form></section>
+<aside class="admin-panel">
+<h2>YOUR STORIES</h2><div class="story-list" id="story-list"><p class="small-note">No stories loaded yet.</p></div>
+<hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+<h2>HOW PUBLISHING WORKS</h2>
+<p class="small-note">This newsroom runs locally in your browser. It does not store a GitHub token or let public visitors write to your repository.</p>
+<p class="small-note"><b>1.</b> Import the current <code>news.json</code> from your repository or start with an empty feed.</p>
+<p class="small-note"><b>2.</b> Write, edit or delete stories here.</p>
+<p class="small-note"><b>3.</b> Export <code>news.json</code>, then replace the repository's file with the downloaded version and commit it.</p>
+<p class="small-note">The editor creates unique IDs automatically. Only one story can be featured at a time.</p>
+<button class="admin-btn" id="start-empty-btn">START WITH EMPTY FEED</button>
+<input type="file" id="import-file" accept=".json,application/json" hidden>
+</aside>
+</div></main>
+<script src="admin.js"></script>
+</body></html>
